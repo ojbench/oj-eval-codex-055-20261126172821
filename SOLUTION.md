@@ -27,3 +27,17 @@ g++ -std=c++11 -Wall -Wextra -Wpedantic -fsanitize=address,undefined -g -Itests 
 Passed: date input and comparisons, every air/train status boundary, cross-year
 car mileage, polymorphic copying and deletion, train deep copies and
 self-assignment, print chaining, and swapping different derived types.
+
+## Judge results
+
+- Submission 879498: compile error because the provided Git submission client
+  sent a repository URL that this judge compiled literally as `src.hpp`.
+- Added `--source-file` to the client to send the header contents through the
+  same API and language setting.
+- Submission 879501: accepted, 100/100, all 20 test groups passed. Maximum
+  individual test time was 421 ms (800 ms limit); peak memory was 190296064
+  bytes (256 MiB limit).
+
+Two of the five allowed submissions were used. The accepted solution is in
+commit b293f3a; the client correction is in commit 795b9c8. Both pushes were
+verified by comparing local HEAD with `git ls-remote` before submission.
